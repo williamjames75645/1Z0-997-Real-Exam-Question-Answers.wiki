@@ -3,9 +3,13 @@ No need to worry for your exam preparation now because DumpsSure is offering **[
 ![](https://sites.google.com/site/realexamquestionanswers/_/rsrc/1597970088711/home/test-engine-book.png?height=320&width=230)
 
 **Exam Name	CompTIA Advanced Security Practitioner (CASP+)**
+
 **Exam Code	CAS-003**
+
 **Duration	165 mins**
+
 **Number of Questions	90**
+
 
 **Why is CASP+ Different?**
 
@@ -16,9 +20,13 @@ CASP+ is the only hands-on, performance-based certification for practitioners �
 The CASP+ certification validates advanced-level competency in risk management, enterprise security operations and architecture, research and collaboration, and integration of enterprise security. The CASP+ exam covers the following:
 
 •	Enterprise security domain expanded to include operations and architecture concepts, techniques and requirements
+
 •	More emphasis on analyzing risk through interpreting trend data and anticipating cyberdefense needs to meet business goals
+
 •	Expanding security control topics to include mobile and small-form factor devices, as well as software vulnerability
+
 •	Broader coverage of integrating cloud and virtualization technologies into a secure enterprise architecture
+
 •	Inclusion of implementing cryptographic techniques, such as blockchain, cryptocurrency and mobile device encryption 
 
 CASP+ is compliant with ISO 17024 standards and approved by the US DoD to meet directive 8140/8570.01-M requirements. Regulators and government rely on ANSI accreditation, because it provides confidence and trust in the outputs of an accredited program. Over 2.3 million CompTIA ISO/ANSI-accredited exams have been delivered since January 1, 2011.
