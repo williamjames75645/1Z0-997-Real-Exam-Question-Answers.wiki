@@ -1,4 +1,6 @@
-It is considered a must possess a study material to urge well-prepared for the DP-900 exam. Most students are worried about the choice of honest study material but DumpsSure has made it easier for them**[DP-900 Online Practice Software](https://www.dumpssure.com/microsoft/real-dp-900-dumps-pdf.html)** by composing DP-900 Dumps. This exam material has helped many touch their dreams by giving them simple access to the particular knowledge of IT. If you read from this material then you'll expect very high grades in your final examination. There’s no topic within the course of MICROSOFT CERTIFIED: AZURE DATA FUNDAMENTALS that has not been captured and cleared in DP-900 Online Practice Software. You not only tend to study stuff in PDF format but also will be provided many other services additionally. You’ll see a glimpse of the services you're getting to have by buying these things.
+It is considered a must possess a study material to urge well-prepared for the DP-900 exam. Most students are worried about the choice of honest study material but DumpsSure has made it easier for them **[DP-900 Online Practice Software](https://www.dumpssure.com/microsoft/real-dp-900-dumps-pdf.html)** by composing DP-900 Dumps. This exam material has helped many touch their dreams by giving them simple access to the particular knowledge of IT. If you read from this material then you'll expect very high grades in your final examination. There’s no topic within the course of MICROSOFT CERTIFIED: AZURE DATA FUNDAMENTALS that has not been captured and cleared in DP-900 Online Practice Software. You not only tend to study stuff in PDF format but also will be provided many other services additionally. You’ll see a glimpse of the services you're getting to have by buying these things.
+
+![](https://sites.google.com/site/dp900onlinepracticesoftware/_/rsrc/1598949282777/home/test-engine-book.png?height=320&width=230)
 
 **A Perfect Study Guide** 
 
@@ -19,6 +21,8 @@ It is practice that strengthens your learning from DP-900 Online Test Engine. So
 **Predictable Success**
  
 DP-900 is so well written that you can say about your success in advance. When you will study from this stuff then you will know how useful it is and you will be able to predict your performance in the final exam. The experts are very confident about the outcomes of their work so you are provided money back guarantee. It means if you fail to secure promised grades in your final IT exam then you can claim your payment back.
+
+![](https://sites.google.com/site/dp900onlinepracticesoftware/_/rsrc/1598949325086/home/dp-900%20%281%29.jpg)
  
 **Simple Purchasing Process**
 
